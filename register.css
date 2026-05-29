@@ -1,0 +1,88 @@
+body {
+    background-image: url("NOSHLY.png");
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 700;
+    color: #fce881;
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 50px; 
+    
+}
+
+span{
+    color:#fce881;
+    font-weight: 700;
+    text-decoration: none;
+
+
+}
+
+span a {
+    text-decoration: none;
+    color:#fce881;
+    font-weight: 700;
+}
+
+input {
+    padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border: none;
+    border-radius: 20px;
+    width: 400px;
+    background-color: rgb(238, 238, 238);
+    color: rgb(0, 0, 0);
+    margin: 20px;
+}
+
+p {
+    color: white;
+    text-align: center;
+    text-decoration:none;
+}
+
+button {
+    align-items: center;
+    background-color: #fce881;
+    color: black;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    margin: 80px;
+    width: 100px;
+    height: 50px;
+    font-weight: 700;
+   transition: all 0.5s ease-in-out;
+
+
+}
+
+button:hover {
+    transition: color 3s ease;
+    background-color: #f3e49b;
+}
+.D {
+    align-items: center;
+    text-decoration: none;
+    
+    color: #fce881;
+    margin: 20px;
+    border: none;
+    border-radius: 20px;
+    margin: 50px;
+    width: 10px;
+    height: 10px;
+    font-weight: 700;
+    transition: all 0.5s ease-in-out;
+    
+
+}
+
+.D:hover {
+    transition: color 3s ease;
+   color: white;
+}
